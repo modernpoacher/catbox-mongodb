@@ -1,6 +1,6 @@
 {
   "name": "@modernpoacher/catbox-mongodb",
-  "version": "1.1.248",
+  "version": "1.1.249",
   "description": "MongoDB adapter for Catbox",
   "keywords": [
     "cache",
